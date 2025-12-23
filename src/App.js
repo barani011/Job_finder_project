@@ -1,6 +1,5 @@
 import React, { useRef, useEffect, useState, Suspense, lazy } from "react";
 import "./App.css";
-import Login from "./Login";
 import Testimonials from "./components/Testimonials";
 
 // Lazy-loaded components
@@ -85,7 +84,6 @@ export default function App() {
   const [fadeIn, setFadeIn] = useState(false);
   const [page, setPage] = useState("home");
   const [selectedJob, setSelectedJob] = useState(null);
-  const [user, setUser] = useState(null);
 
   const [jobs, setJobs] = useState([]);
   const [visibleJobs, setVisibleJobs] = useState(6);
@@ -271,7 +269,6 @@ export default function App() {
     );
   };
 
-  if (!user) return <Login onLoginSuccess={setUser} />;
 
   return (
     <div className="app">
@@ -299,6 +296,7 @@ export default function App() {
 
       <footer>
         <p>© 2025 JobFinder</p>
+        <p style={{ display: "flex", justifyContent: "right", marginLeft: "auto" }}>Designed by Baraninathan SP</p>
       </footer>
     </div>
   );
