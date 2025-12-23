@@ -1,0 +1,78 @@
+.success-stories {
+  padding: 4rem 2rem;
+  background: #0a0f2c;
+  text-align: center;
+}
+
+.success-stories h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #faf5f5;
+  margin-bottom: 2.5rem;
+  letter-spacing: 0.5px;
+}
+
+/* Stories Grid */
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+}
+
+/* Individual Story Card */
+.story-card {
+  background: #282525;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  max-width: 320px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.story-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Story Image */
+.story-photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid #4b6cb7;
+}
+
+/* Story Text */
+.story-card h3 {
+  margin: 0.5rem 0 0;
+  color: #f4eded;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.story-card h4 {
+  color: #4b6cb7;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+.story-card p {
+  font-size: 0.9rem;
+  color: #efebeb;
+  line-height: 1.5;
+  text-align: left;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .success-stories {
+    padding: 3rem 1rem;
+  }
+
+  .story-card {
+    padding: 1.25rem;
+  }
+}
